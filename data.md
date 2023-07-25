@@ -15,6 +15,7 @@
   - [CSV](#csv)
   - [GeoJSON](#geojson)
   - [GPX](#gpx)
+- [Your tasks](#your-tasks)
 - [Tools](#tools)
 
 ## Types of data
@@ -246,7 +247,10 @@ Source: Example track exported from [Switzerland Mobility](https://map.mountainb
 </gpx>                
 ```
 
-
+## Your tasks
+- Model your commute to Emmenbrücke in the JSON format. It should contain at a minimum your starting location, the destination, the mode of transportation, all intermediate stops and the expected duration of the trip. All locations should contain coordinates. 
+- Now transform your JSON data to an XML format.
+- Use ChatGPT to extract JSON data from the extract [about HSLU above](#unstructured-data). What would you want to extract and how do you have the prompt the tool? Try to add in additional information, such as the capital of each canton mentioned in the text or the outline of a canton as GeoJSON. Is the output correct?
 
 ## Tools
 - [Mapbox](https://www.mapbox.com/) to display geo data in GeoJSON, GPX, or KML format.
