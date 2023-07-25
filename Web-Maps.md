@@ -64,5 +64,5 @@ https://docs.mapbox.com/mapbox-gl-js/example/
 *** 
 # Weiteres Material, Übungen
 * Datenformate: GPX File, GEOJSON. Je eine Übung zu beiden Formaten im Mapbox Studio. 
-<a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/praxis-mapbox">Praxis Mapbox (GPX, GeoJSON)</a>
-* Alte Karten über QGIS georeferenzieren und einbetten <a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/qgis">QGIS, MapBox</a>
+<a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/praxis-mapbox">Praxis Mapbox (GPX, GeoJSON)</a>
+* Alte Karten über QGIS georeferenzieren und einbetten <a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/qgis">QGIS, MapBox</a>

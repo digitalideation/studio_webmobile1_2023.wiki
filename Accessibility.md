@@ -46,4 +46,4 @@ Dr. Andreas Uebelbacher, «Access for all»
 
 ## Ausgewählte Checks durchführen
 <b>@Todo</b><br/>
-<a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Accessiblity-Checks">Anleitungen für sieben erste, praktische Checks</a>
+<a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/Accessiblity-Checks">Anleitungen für sieben erste, praktische Checks</a>

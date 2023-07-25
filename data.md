@@ -158,7 +158,7 @@ Water temperatures. Source: [opendata.swiss](https://opendata.swiss/de/dataset/w
             <title>Flussbad Au-Höngg</title>
             <temperatureWater>25</temperatureWater>
             <poiid>flb6938</poiid>
-            <dateModified><![CDATA[Fr, 22.07.2022 12:47]]></dateModified>
+            <dateModified><![CDATA[Fr, 22.07.2023 12:47]]></dateModified>
             <openClosedTextPlain><![CDATA[offen Bad ist gut besucht]]></openClosedTextPlain>
             <urlPage>https://www.stadt-zuerich.ch/content/ssd/de/index/sport/schwimmen/sommerbaeder/flussbad_au_hoengg.html</urlPage>
             <pathPage>/content/ssd/de/index/sport/schwimmen/sommerbaeder/flussbad_au_hoengg</pathPage>
@@ -168,7 +168,7 @@ Water temperatures. Source: [opendata.swiss](https://opendata.swiss/de/dataset/w
             <title>Flussbad Oberer Letten</title>
             <temperatureWater>25</temperatureWater>
             <poiid>flb6939</poiid>
-            <dateModified><![CDATA[Fr, 22.07.2022 14:21]]></dateModified>
+            <dateModified><![CDATA[Fr, 22.07.2023 14:21]]></dateModified>
             <openClosedTextPlain><![CDATA[offen Bad ist sehr gut besucht.]]></openClosedTextPlain>
             <urlPage>https://www.stadt-zuerich.ch/content/ssd/de/index/sport/schwimmen/sommerbaeder/flussbad_oberer_letten.html</urlPage>
             <pathPage>/content/ssd/de/index/sport/schwimmen/sommerbaeder/flussbad_oberer_letten</pathPage>

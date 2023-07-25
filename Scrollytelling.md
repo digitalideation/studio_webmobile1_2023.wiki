@@ -5,7 +5,7 @@ Snowfall demonstrierte, was durch die Zusammenarbeit von sogenannten News Nerds 
 
 International begannen die grossen Medienhäuser, interdisziplinäre Teams aus Journalist:innen und Informatiker:innen aufzubauen. War bei Snowfall noch bloss der Journalist in der Autor:innenzeile präsent, werden <a href="https://pudding.cool/2020/02/authors/">heute Verantwortliche für Story, Data, Code und Design gleichberechtigt prominent</a> aufgeführt. <br/>
 
-NZZ listet aktuell (2022) über 20 Personen im Team <a href="https://www.nzz.ch/impressum/impressum-ld.148422">'Visuals & Editorial Tech'</a> .<br/><br/>
+NZZ listet aktuell (2023) über 20 Personen im Team <a href="https://www.nzz.ch/impressum/impressum-ld.148422">'Visuals & Editorial Tech'</a> .<br/><br/>
 
 
 

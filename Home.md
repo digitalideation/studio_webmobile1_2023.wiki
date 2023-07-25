@@ -1,4 +1,4 @@
-Welcome to the studio_webmobile1_2022 wiki!
+Welcome to the studio_webmobile1_2023 wiki!
 
 # Inhaltliches Briefing
 ## «Webbased Stories and Maps»
