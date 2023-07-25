@@ -23,11 +23,11 @@ Ein Dataset ist eine bearbeitbare Sammlung von GeoJSON-Features. Ihr könnt den 
 ## Übung Dataset erstellen
 * Importiere einen Auszug aus dem Baumkataster der Stadt Zürich als GeoJSON (*). File: https://raw.githubusercontent.com/digitalideation/studio_webmobile1_2021/main/mapbox-standalone-examples/assets/gsz.baumkataster_baumstandorte.json <br/>
 Nach dem Import kannst du jeden Punkt untersuchen und sehen, was dazu erfasst ist, z.Bsp. Pflanzjahr und Kronendurchmesser. 
-* Aus dem Dataset machst du ein Tileset, Neues Tileset erstellen -> Create from Dataset
+* Aus dem Dataset machst du ein Tileset, Klick auf Dataset => Export to Tileset
 * Erstelle einen neuen Blank Stil und eine neue Ebene, wähle die Bäume als Source
 * Gehe auf Stil und wähle 'Stile across Data range' um die Grösse der Punkte abhängig vom Kronendurchmesser zu machen
 * Wähle Color und 'Stile across Data range' um die Farbe der Punkte abhängig vom Kronendurchmesser zu machen
-* Erstelle nochmals eine neue Ebene, wähle die Bäume als Source, diesmal wählst du Text als Type und erstellst einen Filter, um die Bäume, deren Durchmesser eine bestimmte Grösse überschreitet, mit einem Label zu versehen
+* Erstelle nochmals eine neue Ebene, wähle die Bäume als Source, diesmal wählst du "Symbol" als Type und erstellst einen Filter, um die Bäume, deren Durchmesser eine bestimmte Grösse überschreitet, mit einem Label zu versehen
 * Überlege nun, welche Informationslayer du noch hinzufügen möchtest, um diese Karte als Zeichnung zu ergänzen (betrachte sie auch als Zeichnung, nicht nur als Information)
 
 (*) Das gesamte File findest du hier, aber MapBox erlaubt pro Upload bis zu 5MB
