@@ -115,7 +115,7 @@ Below are some data formats that are commonly used for open data, with a special
 JavaScript Object Notation (JSON) is an open standard data exchange and file format. It was derived from JavaScript, but many other programming languages can handle it. JSON is often used in REST APIs. As a JavaScript user, be aware that in JSON notation, all object keys must use double quotes, while JavaScript also allows single or no quotes for keys. Also for strings, only double quotes are allowed.
    
 
-Bathing water quality in Thurgau. Source: [opedata.swiss](https://opendata.swiss/de/dataset/gewasserqualitat-an-offentlichen-badeplatzen-im-kanton-thurgau)
+Bathing water quality in Thurgau. Source: [opendata.swiss](https://opendata.swiss/de/dataset/gewasserqualitat-an-offentlichen-badeplatzen-im-kanton-thurgau)
 
 ```json
 [
