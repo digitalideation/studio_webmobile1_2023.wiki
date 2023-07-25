@@ -29,15 +29,12 @@ Text documents, photos, videos.
 
 Source: [HSLU website](https://www.hslu.ch/en/lucerne-university-of-applied-sciences-and-arts/about-us/portrait/history/)
 
-<code>
-History of the Lucerne University of Applied Sciences and Arts  History in brief
 
-Established in 1997, the Lucerne University of Applied Sciences and Arts is the applied university of the six Central Swiss cantons Lucerne, Uri, Schwyz, Obwalden, Nidwalden and Zug. It is by a clear margin the largest educational institution in the region.
-
-1996: the Federal University of Applied Sciences Act, the legal framework underpinning Switzerland’s applied universities, comes into force. Its objective is to implement a dual education system in Switzerland at tertiary level and boost the country’s economic performance and innovation. The applied universities will be created by converting and merging existing professional colleges in the various Swiss regions. Central Switzerland files a formal request with the Federal Department of Economic Affairs for the establishment and running of the Fachhochschule Zentralschweiz (FHZ – University of Applied Sciences of Central Switzerland), beginning in the 1997/1998 academic year.  
-</code>
-
-
+> History of the Lucerne University of Applied Sciences and Arts  History in brief
+>
+>Established in 1997, the Lucerne University of Applied Sciences and Arts is the applied university of the six Central Swiss cantons Lucerne, Uri, Schwyz, Obwalden, Nidwalden and Zug. It is by a clear margin the largest educational institution in the region.
+>
+>1996: the Federal University of Applied Sciences Act, the legal framework underpinning Switzerland’s applied universities, comes into force. Its objective is to implement a dual education system in Switzerland at tertiary level and boost the country’s economic performance and innovation. The applied universities will be created by converting and merging existing professional colleges in the various Swiss regions. Central Switzerland files a formal request with the Federal Department of Economic Affairs for the establishment and running of the Fachhochschule Zentralschweiz (FHZ – University of Applied Sciences of Central Switzerland), beginning in the 1997/1998 academic year.  
 
 
 Read more on [Wikipedia](https://en.wikipedia.org/wiki/Unstructured_data).
@@ -107,8 +104,8 @@ Let us start a **collection of data sources** in this [document](https://docs.go
 Record or collect your own data (e.g. with a smartwatch, a GPS tracking device or an app on your phone)
 
 ### Extract
-Extract data from unstructured or semi-structured data.
-- Automatically from unstructured or semi-structureed data, for example the location from photos or scraping a website.
+Extract structured data from unstructured or semi-structured data.
+- Automatically from unstructured or semi-structureed data, for example the location from photos or scraping a website. Tools based on large language models such as ChatGPT can help with this task. If you do use them, carefully check the resulting structured data.
 - Manually, turning unstructured data into structured or semi-structured data. For example by reading a myth and creating location entities in a database.
 
 ## Formats
@@ -255,5 +252,5 @@ Source: Example track exported from [Switzerland Mobility](https://map.mountainb
 - [Mapbox](https://www.mapbox.com/) to display geo data in GeoJSON, GPX, or KML format.
 - Microsoft Excel to display and analyse CSV data
 - [Postman](https://www.postman.com/) to access webservices
-- [Hoppscotch](https://hoppscotch.io/) alternative to Postmain, open-source and web-based.
+- [Hoppscotch](https://hoppscotch.io/) alternative to Postman, open-source and web-based.
 - [Visual studio code](https://code.visualstudio.com/) to pretty print JSON or XML documents.
