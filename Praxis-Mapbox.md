@@ -50,3 +50,6 @@ https://docs.mapbox.com/help/tutorials/make-a-heatmap-with-mapbox-gl-js/
 
 ## Track animieren
 Track animieren: [https://docs.mapbox.com/mapbox-gl-js/example/animate-a-line/](https://docs.mapbox.com/mapbox-gl-js/example/animate-a-line/)
+
+## GeoJSON Editor
+Hier kannst du GeoJSON Datein erstellen, anzeigen und editieren: [https://www.youtube.com/@accessify-me/videos](https://www.youtube.com/@accessify-me/videos)
