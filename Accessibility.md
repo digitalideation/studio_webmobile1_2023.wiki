@@ -47,11 +47,11 @@ Quelle: https://www.w3.org/WAI/perspective-videos/<br/>
 
 - ### Schweizer Stiftung Access for All
     Slides «Introduction to accessibility:
-Creating and testing accessible digital content» 
-Dr. Andreas Uebelbacher, «Access for all»
-<br/>
-<b>@Todo</b><br/>
-<a href="resources/Introduction_to_Accessibility_A4a_HSLU_Sildes_10-2022_v1.0_handout.pdf" target="_blank">PDF laden und lesen (Überblick, Einstieg verschaffen)</a>
+    Creating and testing accessible digital content» 
+    Dr. Andreas Uebelbacher, «Access for all»
+    <br/>
+    <b>@Todo</b><br/>
+    <a href="resources/Introduction_to_Accessibility_A4a_HSLU_Sildes_10-2022_v1.0_handout.pdf" target="_blank">PDF laden und lesen (Überblick, Einstieg verschaffen)</a>
 
 - ### Ausgewählte Checks durchführen
     <b>@Todo</b><br/>
