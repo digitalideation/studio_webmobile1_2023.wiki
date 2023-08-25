@@ -45,26 +45,6 @@ Some examples
 
 # Architecture
 
-## Database or content management system (CMS)? 
-In this project, you can choose to work with a content management system (CMS) or a database. 
-Compared to a database (relational or NoSQL), a CMS already does a lot of work for us. It makes it easier to define our content (by providing a UI) and to add content without needing a lot of technical skills. It also provides help to manage media content such as images, which databases typically don't offer. CMS typically also offer functionality such as scheduling when content should be published, multi-language support or the option to save draft. A CMS helps us decouple content (texts, images, etc.) from code. Designers and developers can work independently and still work together. For more complex applications, it can make sense to use a database instead of or alongside a CMS. 
-
-We recommend the [Contentful CMS](https://www.contentful.com/) in this class. Contentful is a headless CMS, which means that it only stores the content, but not the presentation. In a traditional CMSs like Wordpress we would also store presentation (templates) in the CMS. We don't do that in a headless CMS. Instead, the content is accessed over an API and we can choose our own technology to display it. In our case, we will use Vue.js for that.
-
-
-Choose a CMS if
-- your end-users consume content, but don't create content
-- you create your content manually
-- you don't want to write backend code
-- you want to keep the complexity of your project low  and/or you are a small team
-- your content fits well into the CMS model (text, images, articles, ...)
-
-Choose a database if 
-- your end-users or business logic create data
-- you want to bulk import lots of data
-- you are up for a technical challenge and want to write backend code
-
-
 ## Reference architectures
 Below you can find some reference architectures for your project. Depending on your data source, you may also have that as component in you architecture, for example if you access an additional REST API from the server or the client.
 

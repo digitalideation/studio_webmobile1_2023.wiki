@@ -12,7 +12,9 @@ Design Inhalte
 Informatik Inhalte
  <ul>
  <li><a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/Data">Datenquellen und -formate</a></li>
+ <li><a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/Content_Management_Systems">Content Management Systems (CMS)</a></li>
  <li><a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/JavaScript_Frameworks">Single Page Applications und JavaScript Frameworks</a></li>
+  <li><a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/Modern_JavaScript">JavaScript Resources</a></li>
  <li><a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/Requirements_and_Architectures">Requirements und Architektur</a></li>
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/Agile">Agile Prozesse</a></li>
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/Clean_Code_and_Code_Reviews">Clean Code und Code Reviews</a></li>
