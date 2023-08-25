@@ -35,6 +35,7 @@ If your code is not behaving as expected, your mental model and the actual state
 - **Stackoverflow**: If you can isolate the problem and still don't understand why it happens, try asking on Stackoverflow. 
 - **Explain the problem to someone else**: Explaining the problem to someone else can often be enough for you to understand it, if not possibly the other person can help you. The someone else doesn't have to be a person, but could also just be a  [rubber duck](https://en.wikipedia.org/wiki/Rubber_duck_debugging)
 - **Change of scenery**: Sometimes it helps to get away from the code and come back with fresh eyes. Go for a walk, have lunch ...
+- **Ask AI for help**: Copy your problem into a tool like ChatGPT. Treat the answer with caution and don't just copy paste it. Does it help you understand the problem?
 
 # Debug tools (in the browser and the back end)
 - Debugger
