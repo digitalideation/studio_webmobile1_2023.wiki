@@ -1,1 +1,1 @@
-Studio Web & Mobile Design & Engineering 1 – 2023 © Digital Ideation, HSLU, Maria Husmann, Josh Schaub und Hanna Züllig
+Studio Web & Mobile Design & Engineering 1 – 2023 © Digital Ideation, HSLU, Maria Husmann und Hanna Züllig

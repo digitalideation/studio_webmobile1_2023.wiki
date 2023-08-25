@@ -3,7 +3,7 @@ Welcome to the studio_webmobile1_2023 wiki!
 # Inhaltliches Briefing
 ## «Webbased Stories and Maps»
 Ihr erstellt im Modul eine daten- und kartenbasierte Webapplikation, die eine selbstgestellte Frage oder Thematik bearbeitet. Teil des Auftrags ist, dass ihr eure eigene Fragestellung erarbeitet. In dieser Teiloffenheit liegt eine Vorbereitung auf die Bachelorarbeit, bei der ihr ein selbstdefiniertes Projekt verfolgt. <br/>
-Im Workshop vom 22.9. machen wir eine Auslegeordnung von Projekten im Themenbereich. 
+
 Wir bieten euch eine Systematisierung an, anhand der ihr euer eigenes Konzept positionieren könnt: 
 
 * Raum: Lokal – Global – Fiktiv
@@ -13,7 +13,7 @@ Wir bieten euch eine Systematisierung an, anhand der ihr euer eigenes Konzept po
 
 Diese Positionierung (allenfalls ergänzt mit weiteren Kategorien) gibt euch die inhaltliche und visuelle Richtung vor. 
 
-Die zwei Inputs von <a href="https://christianschneider.ch/">Christian Schneider</a> (21.9.) und <a href="https://raluca-nicola.net/">Raluca Nicloa </a> (29.9.) werden euch Einblick in weitere Arbeitsmethoden und Themen geben. 
+Der Input von <a href="https://raluca-nicola.net/">Raluca Nicloa </a> (20.9.) werden euch Einblick in weitere Arbeitsmethoden und Themen geben. 
 Ziel der Konzeptphase wird sein, dass ihr euer eigenes Briefing entwickelt, das 
 * eine leitende Frage zu sozialem Verhalten / Ressourcen / Umwelt / Kunst und Design beinhaltet:
 * Beispiel Ausgangspunkt persönliche Neugier: Wieviele Bäume/Füchse gibt auf Luzerner Stadtgebiet? Woher kommen die Bestandteile meines iPhones? 
