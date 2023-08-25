@@ -1,3 +1,9 @@
+- [Accessibility (Barrierefreiheit)](#accessibility-barrierefreiheit)
+  - [Worum geht es?](#worum-geht-es)
+  - [Wieso ist es wichtig?](#wieso-ist-es-wichtig)
+  - [W3C Guidelines, Geschichte, Komponenten](#w3c-guidelines-geschichte-komponenten)
+  - [Eure Aufgaben](#eure-aufgaben)
+
 # Accessibility (Barrierefreiheit)
 Material für Selbsstudium, circa 120 Minuten 
 
@@ -36,14 +42,17 @@ Im Mai 1999 wurden die Web Content Accessibility Guidelines (WCAG) 1.0 eingefüh
 Quelle: https://www.w3.org/WAI/perspective-videos/<br/>
 
 
-## Schweizer Stiftung Access for All
-Slides «Introduction to accessibility:
+
+## Eure Aufgaben
+
+- ### Schweizer Stiftung Access for All
+    Slides «Introduction to accessibility:
 Creating and testing accessible digital content» 
 Dr. Andreas Uebelbacher, «Access for all»
 <br/>
 <b>@Todo</b><br/>
 <a href="resources/Introduction_to_Accessibility_A4a_HSLU_Sildes_10-2022_v1.0_handout.pdf" target="_blank">PDF laden und lesen (Überblick, Einstieg verschaffen)</a>
 
-## Ausgewählte Checks durchführen
-<b>@Todo</b><br/>
+- ### Ausgewählte Checks durchführen
+    <b>@Todo</b><br/>
 <a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/Accessiblity-Checks">Anleitungen für sieben erste, praktische Checks</a>

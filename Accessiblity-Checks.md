@@ -1,3 +1,15 @@
+- [Übung ausgewählte Checks durchführen](#übung-ausgewählte-checks-durchführen)
+- [Start Checking](#start-checking)
+  - [1. Alternativtexte für Bilder](#1-alternativtexte-für-bilder)
+  - [2. Farbkontraste](#2-farbkontraste)
+  - [3. Textgrössen](#3-textgrössen)
+  - [4. Volle Funktionalität per Tastatur](#4-volle-funktionalität-per-tastatur)
+  - [5. Formulare, Labels und Fehlermeldungen](#5-formulare-labels-und-fehlermeldungen)
+  - [6. HTML Architektur und Semantik](#6-html-architektur-und-semantik)
+  - [7. Fazit eurer Stichproben Tests](#7-fazit-eurer-stichproben-tests)
+  - [Weiterführende Ressourcen](#weiterführende-ressourcen)
+    - [Quellen](#quellen)
+
 # Übung ausgewählte Checks durchführen
 Die folgenden Checks geben dir einen praktischen Einblick in Aspekte, die bei einer Zertifizierung getestet werden. <br/> 
 Zweck dieser ausgewählten praktischen Checks ist es, dass ihr Aspekte von HTML/CSS kennenlernt, die für die Accessiblity relevant sind – die Tests sind jedoch nicht vollständig. 
@@ -233,7 +245,7 @@ Tauscht euch zum Abschluss zu zweit aus: wie hat sich eure Site bei den stichpro
 * https://www.accessibility-checklist.ch/
 * https://www.accessibility-developer-guide.com/
 * https://accessuse.eu/de/ 
-
+* https://www.youtube.com/@accessify-me/videos
 
 ### Quellen
 * https://www.w3.org/WAI
