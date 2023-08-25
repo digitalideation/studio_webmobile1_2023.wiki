@@ -15,3 +15,4 @@
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/Tailwind">Tailwind CSS</a></li>   
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/Web-Maps">Intro Web Maps und Mapbox</a></li> 
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/praxis-mapbox">Praxis Mapbox (GPX, GeoJSON)</a></li> 
+</ul>

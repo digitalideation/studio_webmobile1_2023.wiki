@@ -1,7 +1,5 @@
 - [Database or content management system (CMS)?](#database-or-content-management-system-cms)
 - [Your tasks](#your-tasks)
-  - [Everyone](#everyone)
-  - [Tech students](#tech-students)
 - [Resources](#resources)
   - [Getting started](#getting-started)
   - [Technical guides](#technical-guides)
@@ -26,14 +24,14 @@ Choose a database if
 - you are up for a technical challenge and want to write backend code
 
 # Your tasks
-## Everyone
-Do the tutorial [Beginner's guide to Contentful](https://www.contentful.com/help/contentful-101/).
-Next in groups of 2-3 students, create a content model and content for the following requirements: 
+- Do the tutorial [Beginner's guide to Contentful](https://www.contentful.com/help/contentful-101/).
+
+- Next in groups of 2-3 students, create a content model and content for the following requirements: 
 **Show the commute to HSLU of each team member.**
 It should include at a name and photo for each person in the team, the location of the start and destination for each commute, and for each location a name and a photo. You can add more information if you want to. What content types do you need? Create the content types and add content for each member in the team. We will discuss your solutions in class.
 
-## Tech students
-Using the [content delivery SDK](https://www.contentful.com/developers/docs/javascript/tutorials/using-js-cda-sdk/), display the commutes of your team on a simple website. There is a sample solution [here](https://github.com/digitalideation/studio_webmobile1_2021/tree/master/commute-sample-solution), but try first for yourself.
+
+- Using the [content delivery SDK](https://www.contentful.com/developers/docs/javascript/tutorials/using-js-cda-sdk/), display the commutes of your team on a simple website. There is a sample solution [here](https://github.com/digitalideation/studio_webmobile1_2021/tree/master/commute-sample-solution), but try first for yourself.
 
 # Resources
 

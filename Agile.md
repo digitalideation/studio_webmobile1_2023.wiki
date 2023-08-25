@@ -14,7 +14,6 @@ Here are some ideas to get you started:
   - Online (for example on Trello, Gitlab, Github)
 
 ## Tools
-- [Gitlab at Enterprise Lab (HSLU instance)](https://gitlab.enterpriselab.ch)
 - [Gitlab as a service](https://gitlab.com)
 - [Github](https://gitlab.com)
 - [Trello](https://trello.com/)

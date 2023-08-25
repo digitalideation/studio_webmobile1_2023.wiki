@@ -258,3 +258,4 @@ Source: Example track exported from [Switzerland Mobility](https://map.mountainb
 - [Postman](https://www.postman.com/) to access webservices
 - [Hoppscotch](https://hoppscotch.io/) alternative to Postman, open-source and web-based.
 - [Visual studio code](https://code.visualstudio.com/) to pretty print JSON or XML documents.
+- [geojson.io](https://geojson.io) to create, display and edit GeoJSON
