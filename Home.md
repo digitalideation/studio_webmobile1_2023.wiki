@@ -1,5 +1,3 @@
-Welcome to the studio_webmobile1_2023 wiki!
-
 # Inhaltliches Briefing
 ## «Webbased Stories and Maps»
 Ihr erstellt im Modul eine daten- und kartenbasierte Webapplikation, die eine selbstgestellte Frage oder Thematik bearbeitet. Teil des Auftrags ist, dass ihr eure eigene Fragestellung erarbeitet. In dieser Teiloffenheit liegt eine Vorbereitung auf die Bachelorarbeit, bei der ihr ein selbstdefiniertes Projekt verfolgt. <br/>
