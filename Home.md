@@ -20,4 +20,16 @@ Ziel der Konzeptphase wird sein, dass ihr euer eigenes Briefing entwickelt, das
 * Beispiel Ausgangspunkt Frage: welche Nationen und Einkommensschichten migrieren in welche Quartiere der Stadt Zürich? Und wie hat sich das historisch verändert?
 * Beispiel Ausgangspunkt visuelle Kommunikation: auf welche unterschiedliche Arten wurde das Relief der Schweizer Berge kartographisch dargestellt? Inwiefern ist es möglich, in die Darstellung von Mapbox einzugreifen und einen Reliefschnitt zu integrieren? (https://ralucanicola.github.io/JSAPI_demos/ridgeline-3D/)
 
-<a href="https://docs.google.com/document/d/1ijMmVlom_C062FBuoj5Fs5td0DkQqzLaz7gp4SMY-ww/edit">Mögliche Ausgangspunkte Open Data Sources</a>
+
+## Referenzen & Inspiration
+* https://storytelling.nzz.ch/2015/matterhorn/
+* https://bear71vr.nfb.ca/
+* https://blog.mapbox.com/
+* https://www.nzz.ch/visuals 
+* https://www.tagesanzeiger.ch/author/68585244/dariush-mehdiaraghi (ehemaliger DI Student)
+* https://www.morgenpost.de/interaktiv/
+* https://veloviewer.com/
+* https://www.strava.com/
+
+## Datenquellen
+Mögliche Ausgangspunkte [Open Data Sources](https://docs.google.com/document/d/1ijMmVlom_C062FBuoj5Fs5td0DkQqzLaz7gp4SMY-ww/edit) (gerne ergänzen)
