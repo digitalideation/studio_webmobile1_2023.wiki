@@ -16,6 +16,7 @@ Tilesets könnt ihr aus folgenden Dateiformaten erstellen: MBTiles-, KML-, GPX-,
 * Linie als Typ wählen (der Standard ist Füllung)
 * Zu Stil wechseln und Stil bearbeiten (Farbe, Blur, Strichdicke etc.)
 Videotutorial: https://www.loom.com/share/09b000d7e6d34563ab3b72417c009213
+* Eine Musterlösung für die Einbindung im Code gibt es [hier](https://github.com/digitalideation/studio_webmobile1_2023/tree/main/mapbox-solution), wobei das ganze Styling im Mapbox-Studio ist und hier nicht einsehbar ist.
 
 # Dataset
 Ein Dataset ist eine bearbeitbare Sammlung von GeoJSON-Features. Ihr könnt den Dataset-Editor von Mapbox Studio oder die Datasets-API, um Datasets zu erstellen und zu bearbeiten. Dabei könnt ihr selber zeichnen oder bestehende Sets importieren -> Datasets müssen in Tilesets exportiert werden, um im Stileditor gestaltet werden zu können.
