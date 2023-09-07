@@ -21,7 +21,7 @@ https://docs.mapbox.com/mapbox-gl-js/guides/
 https://studio.mapbox.com/
 
 Beide Links bieten Zugriff auf das Styling (https://docs.mapbox.com/mapbox-gl-js/style-spec/). Mapbox GL JS tut dies über eine JavaScript SDK und Mapbox Studio über einen Online Editor. 
-In unserem Modul werden die Informatiker eher mit Mapbox GL JS, die Designer eher mit dem Studio arbeiten. 
+In unserem Modul werden die Informatiker*innen eher mit Mapbox GL JS, die Designer*innen eher mit dem Studio arbeiten. 
 Die Tutorials hier sind gekennzeichnet, ob sie Code (API) beinhalten oder Mapbox Studio (noCode): https://docs.mapbox.com/help/tutorials/<br/>
 
 # Eure Intro Aufgaben
