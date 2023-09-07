@@ -21,11 +21,11 @@ https://docs.mapbox.com/mapbox-gl-js/guides/
 https://studio.mapbox.com/
 
 Beide Links bieten Zugriff auf das Styling (https://docs.mapbox.com/mapbox-gl-js/style-spec/). Mapbox GL JS tut dies über eine JavaScript SDK und Mapbox Studio über einen Online Editor. 
-In unserem Modul werden die Informatiker eher mit Mapbox GL JS, die Designer eher mit dem Studio arbeiten. 
+In unserem Modul werden die Informatiker:innen eher mit Mapbox GL JS, die Designer:innen eher mit dem Studio arbeiten. 
 Die Tutorials hier sind gekennzeichnet, ob sie Code (API) beinhalten oder Mapbox Studio (noCode): https://docs.mapbox.com/help/tutorials/<br/>
 
 # Eure Intro Aufgaben
-## Designer
+## Fokus Design
 ### Mapbox Studio 
 Mapbox Studio ist die Mapbox-Anwendung zur Verwaltung von Geodaten und zum Entwerfen benutzerdefinierter Kartenstile. Ihr verwendet Mapbox Studio, um eine Karte nach deinen genauen Vorgaben zu erstellen und zu gestalten, indem du deine eigenen Daten hochlädst und bearbeitest, von Mapbox bereitgestellte Tilesets verwendest, benutzerdefinierte Schriftarten und Symbole hinzufügst oder die integrierten Kartenstile der Vorlage verfeinerst. 
 Insta: https://www.instagram.com/mapbox/?igshid=1s1rfku4d50oq
@@ -47,7 +47,7 @@ https://docs.mapbox.com/studio-manual/help/#tutorials
 ### Examples Studio
 https://docs.mapbox.com/studio-manual/examples/
 
-## Informatiker
+## Fokus Informatik
 Ein Mapbox-Stil ist ein Dokument, das das visuelle Erscheinungsbild einer Karte definiert: welche Daten gezeichnet werden sollen, die Reihenfolge, in der sie eingezeichnet werden sollen, und wie die Daten beim Zeichnen zu gestalten sind. Ein Stildokument ist ein JSON-Objekt mit einer bestimmten Stammebene und verschachtelten Eigenschaften. Diese Seite unten gibt euch einen Überblick über die Stilspezifikation, verschafft euch hier einen ersten Überblick. Zielpublikum: Entwickler, welche die stylebezogenen Features der SDK benutzen wollen oder Designer, die styles programmatisch und nicht über mapbox Studio festlegen wollen. 
 ### Überblick
 https://docs.mapbox.com/mapbox-gl-js/style-spec/<br/>
