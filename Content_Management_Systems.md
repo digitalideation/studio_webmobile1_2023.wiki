@@ -31,7 +31,7 @@ Choose a database if
 It should include at a name and photo for each person in the team, the location of the start and destination for each commute, and for each location a name and a photo. You can add more information if you want to. What content types do you need? Create the content types and add content for each member in the team. We will discuss your solutions in class.
 
 
-- Using the [content delivery SDK](https://www.contentful.com/developers/docs/javascript/tutorials/using-js-cda-sdk/), display the commutes of your team on a simple website. There is a sample solution [here](https://github.com/digitalideation/studio_webmobile1_2021/tree/master/commute-sample-solution), but try first for yourself.
+- Using the [content delivery SDK](https://www.contentful.com/developers/docs/javascript/tutorials/using-js-cda-sdk/), display the commutes of your team on a simple website. There is a sample solution [here](https://github.com/digitalideation/studio_webmobile1_2023/tree/main/contentful-solution), but try first for yourself.
 
 # Resources
 
