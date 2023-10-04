@@ -46,6 +46,7 @@ Videotutorial: https://www.loom.com/share/4566e85d5a0b4834afb8371976f78a4c
 Ein Tutorial zur Einbindung von geojson über die SDK. Erstellung einer Heatmap basierend auf Baumdichte und Alter.
 https://docs.mapbox.com/help/tutorials/make-a-heatmap-with-mapbox-gl-js/
 
+
 ## Custom Markers
 [https://docs.mapbox.com/help/tutorials/custom-markers-gl-js/](https://docs.mapbox.com/help/tutorials/custom-markers-gl-js/)
 
@@ -54,3 +55,11 @@ Track animieren: [https://docs.mapbox.com/mapbox-gl-js/example/animate-a-line/](
 
 ## GeoJSON Editor
 Hier kannst du GeoJSON Datein erstellen, anzeigen und editieren: [https://www.youtube.com/@accessify-me/videos](https://www.youtube.com/@accessify-me/videos)
+
+## 3D Karten
+Für jeden Style kannst du im Mapbox Studio im Menü "Global" 3D Terrain einschalten. Die ist auch programmatisch möglich: https://docs.mapbox.com/mapbox-gl-js/example/add-terrain/
+
+
+## Terrain nach Höhe einfärben
+Um das Terrain nach Höhe einzufärben, erstelle einen neuen Layer vom Typ "Data visualization". Wähle als Data source "contour" (aus Mapbox Terrain V2) aus. Wähle als "ele" als data field aus, das nach Color gemappt wird. Wähle die Farben aus, die den jeweiligen Metern über (oder unter) Meer enstprechen sollen. Wenn du fliessend Farbübergänge willst, wähle "continous" als data type, für harte Übergänge wähle "Bucketed".
+
