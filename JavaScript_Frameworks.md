@@ -86,7 +86,7 @@ In the classic multi-page application model, any time the user navigates around 
 Search engines crawl websites and index them. When content is loaded dynamically with JavaScript, it is harder from crawlers to find the content. Google has published some [best practices](https://developers.google.com/search/docs/advanced/javascript/javascript-seo-basics?hl=en) for search engine optimization (SEO) with JavaScript
 
 # JavaScript frameworks
-JavaScript framework play a big part in modern software development. They can help structure code, encourage re-use of code and provide all sorts of tooling for developers. Today, job descriptions for front-end or fullstack development positions will almost always ask for experience with a client-side JavaScript framework. Which one you have expierence with is often of less importance (at least for junior positions), so don't worry too much about choosing the right one.
+JavaScript framework play a big part in modern software development. They can help structure code, encourage re-use of code and provide all sorts of tooling for developers. Today, job descriptions for front-end or full-stack development positions will almost always ask for experience with a client-side JavaScript framework. Which one you have experience with is often of less importance (at least for junior positions), so don't worry too much about choosing the right one.
 
 ## Common features
 
@@ -122,7 +122,7 @@ JavaScript framework play a big part in modern software development. They can he
 ## The big three
 - [**Angular / AngularJS**](https://angular.io/): Initial release as AngularJS in 2010, complete re-write in 2016 and released under the name Angular. Developed by Google.
 - [**React**](https://reactjs.org/): Released in 2013 by Facebook.
-- [**Vue**](https://vuejs.org/): Released in 2014, developed by Evan You and maintened by an open-source community.
+- [**Vue**](https://vuejs.org/): Released in 2014, developed by Evan You and maintained by an open-source community.
 
 
 ## How to choose a framework
@@ -144,13 +144,13 @@ Things to consider include
 If you're interested in looking at a small demo project implemented with different frameworks, have a look at [TodoMVC](https://todomvc.com/). Note that the project is older and may not use the newest version of each framework. Or have a look at how Wikimedia debated the choice in this [RFC](https://phabricator.wikimedia.org/T241180).
 
 ## Performance implications
-JavaScript framework bring an overhead compared to plain HTML & JavaScript websites (sometimes called VanillaJS). The framework JavaScript code needs to be downloaded and executed in addtion of your application code. 
+JavaScript framework bring an overhead compared to plain HTML & JavaScript websites (sometimes called VanillaJS). The framework JavaScript code needs to be downloaded and executed in addition of your application code. 
 
 
 # Web Components
-The JavaScript frameworks mentioned above solve address some of the challenges that arose when developers started to build more complex applications with JavaScript. A major feature of these frameworks is support for re-usable components. For example, a special card element can be written once and re-used in multiple places. However, re-use is only supported well within the same framewok and it is not advisable to mix and match components from React, Vue, and Angular in single website. 
+The JavaScript frameworks mentioned above solve address some of the challenges that arose when developers started to build more complex applications with JavaScript. A major feature of these frameworks is support for re-usable components. For example, a special card element can be written once and re-used in multiple places. However, re-use is only supported well within the same framework and it is not advisable to mix and match components from React, Vue, and Angular in single website. 
 
-To bring a component model natively to the web platform, a set of new standards has been created. The standards support encapsulation, templating and the custom elements natively in the web platfrom through [shadow DOM, HTML templates and custom elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components).
+To bring a component model natively to the web platform, a set of new standards has been created. The standards support encapsulation, templating and the custom elements natively in the web platform through [shadow DOM, HTML templates and custom elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components).
 
 Frameworks exist for web components that provide syntactic sugar and additional features on top of the web standards, for example [Stencil](https://stenciljs.com/) or [lit](https://lit.dev/). Vue also integrates the web component standards and can integrate native web components as well as export Vue components as web components ([see docs](https://vuejs.org/guide/extras/web-components.html#web-components-vs-vue-components)).
 
@@ -163,7 +163,7 @@ Remember that you can write websites without a JavaScript framework and not ever
   - [Text based, offical](https://vuejs.org/tutorial/#step-1)
   - [Text based, MDN](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks#vue_tutorials)
 
-- Create a simple application that displays the commutes of your team
+- Create a simple application that displays the commutes of your team. You can find a sample solution [here](https://github.com/digitalideation/studio_webmobile1_2023/tree/main/mapbox-solution).
 
 # Sources / reading material
 1. [Single-Page Applications vs. Multi-Page Applications](https://web.dev/learn/pwa/architecture/)
