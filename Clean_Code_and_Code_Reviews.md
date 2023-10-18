@@ -55,7 +55,7 @@ Image Credit: [Geek and poke](https://geek-and-poke.com/)
 
 
 ## Your task
-From now on, follow the feature branch workflow and have all merges into master reviewed by someone else. Make sure that the reviews are balanced across the class. Each student from focus I has to hand in three code reviews that they performed at the end of this block.
+From now on, follow the feature branch workflow and have all merges into master reviewed by someone else. Make sure that the reviews are balanced across the class. Each student from focus I has to hand in two code reviews that they performed at the end of this block.
 
 ## Resources
 1. [Clean code for JavaScript](https://github.com/ryanmcdermott/clean-code-javascript)
