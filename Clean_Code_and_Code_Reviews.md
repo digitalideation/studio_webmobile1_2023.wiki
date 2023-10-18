@@ -2,6 +2,8 @@
 ## Exercise
 Write at least five characteristics of good code on posts it. We will collect them in the class.
 
+![collection of post-its about clean code](resources/clean_code.jpg)
+
 ## Reading
 Have a look at the [clean code principles for JavaScript](https://github.com/ryanmcdermott/clean-code-javascript) by Ryan McDermott. Pick one that we have not collected in the class and that you find important. Explain it to the class and why you find it important. Do you find one that you disagree with? If yes, present it and explain why.
 
