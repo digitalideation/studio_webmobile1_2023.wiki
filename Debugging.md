@@ -38,6 +38,7 @@ If your code is not behaving as expected, your mental model and the actual state
 - **Ask AI for help**: Copy your problem into a tool like ChatGPT. Treat the answer with caution and don't just copy paste it. Does it help you understand the problem?
 
 # Debug tools (in the browser and the back end)
+![Debug View in Chrome](resources/debugging.jpg)
 - Debugger
   - Breakpoint
   - Stepping into functions and out of functions
