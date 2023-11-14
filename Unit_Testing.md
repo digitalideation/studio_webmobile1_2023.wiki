@@ -1,6 +1,6 @@
 # Testing Vue apps
 - Watch the [Unit Testing Vue video](https://www.youtube.com/watch?v=DT0p2EFTm9U)
-- Watch the [Vitest video](https://www.youtube.com/watch?v=snCLQmINqCU)
+- Follow the [getting started guide](https://vitest.dev/guide/#getting-started) to install Vitest
 - Install Vitest
 - Install Vue test-utils
 - Optionally install the Vitest VS Code plugin
@@ -14,12 +14,14 @@ Analyse your application and figure out where it makes sense to tests. Write a s
 - [Vue documentation on testing](https://vuejs.org/guide/scaling-up/testing.html)
 - [Vitest](https://vitest.dev/)
 - [Vitest VS Code plugin](https://marketplace.visualstudio.com/items?itemName=ZixuanChen.vitest-explorer)
-- [Unit Testing Vue video](https://www.youtube.com/watch?v=DT0p2EFTm9U)
+- [Short Unit Testing Vue video](https://www.youtube.com/watch?v=DT0p2EFTm9U)
+- [Longer Unit Testing Vue video](https://www.youtube.com/watch?v=iD_d3jTJxxU)
+- [Vue Test Utils Crash Course](https://test-utils.vuejs.org/guide/essentials/a-crash-course.html)
 - [Vitest video](https://www.youtube.com/watch?v=snCLQmINqCU)
 - [React documentation on testing](https://reactjs.org/docs/testing.html)
-- [Jest JavaScript testing framework](https://jestjs.io/)
 - [React Testing library](https://testing-library.com/docs/react-testing-library/intro/)
-- [Unit tests for PhP](https://phpunit.de/getting-started/phpunit-9.html)
 - [Front-end testing is for everyone - article on CSS tricks](https://css-tricks.com/front-end-testing-is-for-everyone)
 - [Front-end testing pitfalls - Smashing Magazine](https://www.smashingmagazine.com/2021/07/frontend-testing-pitfalls/)
 - [Vitest with Github actions](https://www.the-koi.com/projects/setting-up-a-superfast-ci-with-vitest-and-github-actions/)
+- [Vitest Expect Syntax](https://vitest.dev/api/expect.html)
+- [Chai Assert Syntax](https://www.chaijs.com/api/assert/)
