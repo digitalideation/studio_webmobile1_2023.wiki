@@ -8,7 +8,7 @@
 - Optionally set up CI in with Github actions
 
 ## Your task
-Analyse your application and figure out where it makes sense to tests. Write a set of unit and component tests on your application. It is a good idea to also make your test fail in the beginning to make sure your tests are testing what you think they are.
+Analyse your application and figure out where it makes sense to tests. Write a set of unit and/or component tests on your application. It is a good idea to also make your test fail in the beginning to make sure your tests are testing what you think they are.
 
 # Resources
 - [Vue documentation on testing](https://vuejs.org/guide/scaling-up/testing.html)
