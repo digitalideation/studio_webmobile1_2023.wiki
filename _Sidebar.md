@@ -10,6 +10,8 @@
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/Unit_Testing">Unit and Component Testing</a></li>
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/End_to_End_Testing">End-to-End Testing</a></li>
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/Performance_Testing">Performance Testing</a></li>
+  <li><a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/Responsiveness_Testing">Responsiveness Testing</a></li>
+
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/Accessibility">Accessibility</a></li> 
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/Scrollytelling">Scrollytelling</a></li> 
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2023/wiki/Tailwind">Tailwind CSS</a></li>   
